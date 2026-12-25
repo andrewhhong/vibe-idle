@@ -2,24 +2,74 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vibe Idle</title>
+<meta name="apple-itunes-app" content="app-id=6803729921">
+<meta name="description" content="Vibe Idle: Programmer Clicker is a pixel-art idle game about writing less and less of your own code. Free on iPhone. No ads.">
+<title>Vibe Idle: Programmer Clicker</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
- body { max-width: 42rem; margin: 4rem auto; padding: 0 1.25rem;
-        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        color: #1a1a1a; background: #fff; }
- h1 { font-size: 2rem; margin-bottom: .25rem; }
- .sub { color: #666; margin-top: 0; }
- a { color: #1D7A46; }
- @media (prefers-color-scheme: dark) {
-   body { color: #e6edf3; background: #0E1220; }
-   .sub { color: #8B96A8; }
-   a { color: #3CF281; }
- }
+  :root { color-scheme: light dark; }
+  body { max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem 4rem;
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 2rem; margin: .6rem 0 .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.4rem; }
+  .sub { color: #555; margin-top: 0; }
+  a { color: #1D7A46; }
+  .icon { width: 88px; height: 88px; border-radius: 20px; image-rendering: pixelated; display: block; }
+  .badge { display: inline-block; margin: .4rem 0 .2rem; background: #fff; border-radius: 8px; padding: 4px; }
+  .badge img { display: block; height: 44px; width: auto; }
+  .shots { display: flex; gap: .75rem; overflow-x: auto; padding: .4rem 0 1rem; }
+  .shots img { height: 420px; width: auto; border-radius: 12px; border: 1px solid #d0d7de; }
+  video { width: 100%; max-width: 320px; border-radius: 12px; background: #0E1220; display: block; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: .4rem .6rem .4rem 0; border-bottom: 1px solid #d0d7de; }
+  th { width: 9.5rem; font-weight: 600; }
+  .note { font-size: .95rem; color: #555; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6edf3; background: #0E1220; }
+    .sub, .note { color: #8B96A8; }
+    a { color: #3CF281; }
+    .shots img { border-color: #2a3348; }
+    th, td { border-bottom-color: #2a3348; }
+  }
 </style></head><body>
-<h1>Vibe Idle</h1>
-<p class="sub">An idle game about four eras of software development, ending with a lever nobody reads the diffs behind.</p>
-<p>Coming to the App Store.</p>
+<img class="icon" src="assets/icon-1024.png" width="88" height="88" alt="Vibe Idle app icon">
+<h1>Vibe Idle: Programmer Clicker</h1>
+<p class="sub">An idle game about writing less and less of your own code. Free on iPhone. No ads, no tracking, no account.</p>
+<p>You used to write the code yourself. Then autocomplete wrote it. Now you just tap Accept.</p>
+<p><a class="badge" href="https://apps.apple.com/us/app/vibe-idle-programmer-clicker/id6803729921"><img src="assets/app-store-badge.svg" width="132" height="44" alt="Download on the App Store"></a></p>
+<p><a href="https://apps.apple.com/us/app/vibe-idle-programmer-clicker/id6803729921">View Vibe Idle on the App Store</a></p>
+
+<h2>Tap, automate, stop reading the diffs</h2>
+<p>Start in The Artisan Age, typing every character by hand. End up pulling an Accept All lever while the numbers climb anyway. Reset in a Great Rewrite for permanent bonuses. In version 1.3, a brand-new late-game era awaits after Era 4, along with programmer customization.</p>
+
+<h2>Screenshots</h2>
+<div class="shots">
+  <img src="assets/screenshots/01_hero.png" alt="Vibe Idle gameplay: Nobody reads the diffs">
+  <img src="assets/screenshots/02_eras.png" alt="Vibe Idle gameplay: Every line by hand">
+  <img src="assets/screenshots/03_build.png" alt="Vibe Idle gameplay: Hire an intern script">
+  <img src="assets/screenshots/04_prestige.png" alt="Vibe Idle gameplay: Rewrite it all">
+  <img src="assets/screenshots/05_events.png" alt="Vibe Idle gameplay: Make the call">
+  <img src="assets/screenshots/06_privacy.png" alt="Vibe Idle gameplay: Data Not Collected">
+</div>
+
+<h2>Gameplay</h2>
+<video src="assets/video/eras_4stages.mp4" controls playsinline preload="metadata" poster="assets/screenshots/02_eras.png"></video>
+<p class="note">About 20 seconds of gameplay, from typing every line by hand to the Accept All lever.</p>
+
+<h2>How it is made</h2>
+<p>Every sprite is a text file compiled to pixels by a sprite compiler. Every sound is synthesized from a JSON score by a sound compiler, with no samples. A headless simulator plays 2,000 hours of the economy before a balance change ships.</p>
+
+<h2>Purchases, plainly</h2>
+<p>Free, no ads. Optional token packs count like hours of your own income, and there is a one-time $4.99 Supporter Pack with extra Hoodie and Chair styles and a permanent +25% boost. Every era can be reached by playing.</p>
+<p>iPhone, iOS 17 or later. Not currently available in the EU.</p>
+
+<h2>Already playing?</h2>
+<p>If you are enjoying Vibe Idle, a rating or review helps other people find it. <a href="https://apps.apple.com/us/app/vibe-idle-programmer-clicker/id6803729921?action=write-review">Write a review on the App Store</a>.</p>
+
 <ul>
+  <li><a href="press.html">Press kit</a></li>
   <li><a href="privacy-policy.html">Privacy Policy</a></li>
 </ul>
 <p class="sub">Made by Andrew Hong · <a href="mailto:haetaeco@gmail.com">haetaeco@gmail.com</a></p>
